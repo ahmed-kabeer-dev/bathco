@@ -1,0 +1,171 @@
+.products-page {
+  font-family: "Poppins", sans-serif;
+}
+
+/* ========== Hero Section ========== */
+.hero-section {
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.hero-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4); /* Dark overlay */
+}
+
+.hero-text {
+  position: relative;
+  text-align: center;
+  color: #fff;
+  z-index: 2;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 18px;
+}
+
+/* ========== Collections ========== */
+.collections {
+  text-align: center;
+  margin: 60px auto;
+  max-width: 1200px;
+}
+
+.collections h3 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.collection-cards {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.collection-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: none;
+  background: none;
+}
+
+.collection-card img {
+  width: 280px;  /* 🔹 Bigger size */
+  height: auto;
+  object-fit: contain;
+}
+
+.collection-card button {
+  margin-top: 15px;
+  padding: 10px 24px;
+  background-color: #5a3e2b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.collection-card button:hover {
+  background-color: #3a2619;
+}
+
+/* ========== New Arrivals ========== */
+.new-arrivals {
+  margin: 80px auto;
+  max-width: 1200px;
+  text-align: center;
+}
+
+.new-arrivals h3 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.arrival-cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.arrival-card {
+  width: 260px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.arrival-card:hover {
+  transform: translateY(-8px);
+}
+
+.arrival-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.product-name {
+  margin-top: 15px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.price {
+  margin-top: 6px;
+  color: #5a3e2b;
+  font-weight: 500;
+  font-size: 15px;
+}
+/* Product Card Pricing */
+.product-pricing {
+  margin-top: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.product-pricing .original-price {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 14px;
+}
+
+.product-pricing .discount-price {
+  color: #e63946;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* Discount Badge */
+.discount-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: #e63946;
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 3px 6px;
+  border-radius: 4px;
+}
