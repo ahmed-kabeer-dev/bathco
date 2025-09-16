@@ -1,0 +1,225 @@
+/* src/styles/Users.css */
+
+/* Page Container */
+.users-page {
+  background: #f8f9fc; /* light subtle background */
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", "Roboto", sans-serif;
+}
+
+/* Page Title */
+.users-page h1 {
+  margin-bottom: 25px;
+  color: #1a73e8;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Search Box */
+.search-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.search-box input {
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  flex: 1;
+  min-width: 180px;
+  transition: all 0.2s ease;
+}
+
+.search-box input:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 0 6px rgba(26, 115, 232, 0.2);
+}
+
+/* Buttons */
+.btn-search,
+.btn-add {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-search {
+  background: #1a73e8;
+  color: #fff;
+}
+.btn-search:hover {
+  background: #155ab6;
+}
+
+.btn-add {
+  background: #28a745;
+  color: #fff;
+}
+.btn-add:hover {
+  background: #218838;
+}
+
+/* Table */
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+.users-table th,
+.users-table td {
+  padding: 14px 16px;
+  text-align: left;
+  font-size: 14px;
+  color: #444;
+}
+
+.users-table th {
+  background: #e8f0fe;
+  color: #1a73e8;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.users-table tr:nth-child(even) {
+  background: #f7f9fc;
+}
+
+.users-table tr:hover {
+  background: #e3f2fd;
+}
+
+/* Action Buttons */
+.btn-edit,
+.btn-delete {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  margin-right: 6px;
+  font-size: 13px;
+}
+
+.btn-edit {
+  background: #ffc107;
+  color: #1a1a1a;
+}
+.btn-edit:hover {
+  background: #e0a800;
+}
+
+.btn-delete {
+  background: #dc3545;
+  color: white;
+}
+.btn-delete:hover {
+  background: #b52a37;
+}
+
+/* Modal Overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* Modal Box */
+.modal-content {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  width: 450px;
+  max-width: 95%;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.modal-content h2 {
+  margin-bottom: 25px;
+  color: #1a73e8;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Modal Form */
+.modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.modal-form input,
+.modal-form select {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.modal-form input:focus,
+.modal-form select:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 0 6px rgba(26, 115, 232, 0.2);
+}
+
+/* Modal Actions */
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.btn-save {
+  background: #1a73e8;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 10px;
+}
+.btn-save:hover {
+  background: #155ab6;
+}
+
+.btn-cancel {
+  background: #6c757d;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 10px;
+}
+.btn-cancel:hover {
+  background: #5a6268;
+}
+
+/* Smooth Fade-in */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
