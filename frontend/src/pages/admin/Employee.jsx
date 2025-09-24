@@ -235,8 +235,20 @@ function Employee() {
 
   return (
     <AdminDashboard>
+      
       <div className="employee-page">
-        {/* Search */}
+
+        {/* Tabs */}
+        <div className="tab-buttons">
+          <button className={`tab-btn ${activeTab === "employees" ? "active" : ""}`} onClick={() => setActiveTab("employees")}>Employees</button>
+          <button className={`tab-btn ${activeTab === "reports" ? "active" : ""}`} onClick={() => setActiveTab("reports")}>Reports & Analytics</button>
+        </div>
+        
+
+        {/* Employees Tab */}
+        {activeTab === "employees" && (
+          <>
+          {/* Search */}
         <div className="search-box">
           <input
             type="text"
@@ -248,15 +260,7 @@ function Employee() {
           <button className="btn-add" onClick={() => setShowAddForm(true)}>+ Add Employee</button>
         </div>
 
-        {/* Tabs */}
-        <div className="tab-buttons">
-          <button className={`tab-btn ${activeTab === "employees" ? "active" : ""}`} onClick={() => setActiveTab("employees")}>Employees</button>
-          <button className={`tab-btn ${activeTab === "reports" ? "active" : ""}`} onClick={() => setActiveTab("reports")}>Reports & Analytics</button>
-        </div>
-
-        {/* Employees Tab */}
-        {activeTab === "employees" && (
-          <>
+      
             <h1>Employee Management</h1>
             {showAddForm && (
               <>
@@ -329,6 +333,8 @@ function Employee() {
 
         {/* Reports & Analytics Tab */}
         {activeTab === "reports" && (
+          
+          
           <div className="reports-section">
             <h2>Employee Analytics</h2>
             <div className="reports-metrics">

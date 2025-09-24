@@ -275,33 +275,34 @@
 /* ==================== Tabs for Employee & Report Section ==================== */
 .tab-buttons {
   display: flex;
-  gap: 12px;
+  width: 100%;
   margin-bottom: 20px;
+  background: linear-gradient(135deg, #3b4cca, #6a5af9);
+  border-radius: 8px; /* optional, for rounded corners */
+  overflow: hidden;   /* make sure buttons stay inside rounded container */
 }
 
 .tab-btn {
-  padding: 10px 18px;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  background: #f8f9fa;
+  flex: 1;               /* each button takes equal width */
+  padding: 12px 0;       /* vertical padding, horizontal handled by flex */
+  border: none;
   font-weight: 500;
-  color: #555;
   cursor: pointer;
   transition: all 0.3s ease;
-}
-
-.tab-btn:hover {
-  background: #e9efff;
-  border-color: #3b4cca;
-  color: #3b4cca;
+  background-color: transparent;
+  color: white;
+  text-align: center;
+  font-size: 16px;
 }
 
 .tab-btn.active {
-  background: linear-gradient(135deg, #3b4cca, #6a5af9);
-  color: #fff;
-  border: none;
-  box-shadow: 0 4px 12px rgba(59, 76, 202, 0.25);
+  background-color: rgba(255, 255, 255, 0.2); /* highlight active tab */
 }
+
+.tab-btn:hover {
+  background-color: rgba(247, 235, 235, 0.1); /* subtle hover effect */
+}
+
 /* ==================== Reports & Analytics Section ==================== */
 .reports-section {
   margin-top: 30px;
