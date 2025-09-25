@@ -237,6 +237,7 @@ function Employee() {
     <AdminDashboard>
       
       <div className="employee-page">
+        <h1>Employee Management</h1>
 
         {/* Tabs */}
         <div className="tab-buttons">
@@ -261,7 +262,7 @@ function Employee() {
         </div>
 
       
-            <h1>Employee Management</h1>
+            
             {showAddForm && (
               <>
                 <div className="modal-overlay" onClick={() => setShowAddForm(false)}></div>
