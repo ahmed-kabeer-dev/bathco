@@ -15,21 +15,7 @@ const Home = () => {
       <Navbar />
       <HeroSlider />
 
-      {/* Enhanced Search Bar */}
-      <div className="search-bar" style={{ padding: "30px", textAlign: "center" }}>
-        <input
-          type="text"
-          placeholder="🔍 Search for products..."
-          style={{
-            width: "50%",
-            padding: "14px 22px",
-            borderRadius: "30px",
-            border: "1px solid #ccc",
-            boxShadow: "0 6px 15px rgba(0,0,0,0.1)",
-            fontSize: "16px",
-          }}
-        />
-      </div>
+      
 
       {/* Product Carousel */}
       <ProductCarousel />
@@ -76,23 +62,54 @@ const Home = () => {
       </section>
 
       {/* Why Choosing Us Section */}
-      <section className="why-choose-us">
-        <h2>Why Choosing Us</h2>
-        <div className="why-cards">
-          <div className="why-card">
-            <h3>Premium Quality Products</h3>
-            <p>The advantage of hiring a workspace with us is that gives you comfortable service and all-around facilities.</p>
-          </div>
-          <div className="why-card">
-            <h3>Affordable Luxury</h3>
-            <p>Enjoy beautifully crafted products at prices that suit your budget—luxury living made accessible.</p>
-          </div>
-          <div className="why-card">
-            <h3>Wide Variety</h3>
-            <p>From classic to modern designs, our extensive collection lets you find the perfect match for your taste and needs.</p>
-          </div>
-        </div>
-      </section>
+      {/* Why Choosing Us Section */}
+<section className="why-choose-us">
+  <h2>Why Choose Us</h2>
+  <div className="why-cards">
+    <div className="why-card">
+      <img
+        src="https://i.pinimg.com/736x/28/8e/1f/288e1f3d0b25fd0f88366bc68c35235a.jpg"
+        alt="Premium Quality"
+      />
+      <div className="why-content">
+        <h3>Premium Quality Products</h3>
+        <p>
+          The advantage of choosing us is our commitment to superior craftsmanship,
+          exceptional service, and long-lasting quality in every product we deliver.
+        </p>
+      </div>
+    </div>
+
+    <div className="why-card">
+      <img
+        src="https://i.pinimg.com/736x/76/62/8e/76628e175dabbe7a3668e8af753c2266.jpg"
+        alt="Affordable Luxury"
+      />
+      <div className="why-content">
+        <h3>Affordable Luxury</h3>
+        <p>
+          Enjoy beautifully crafted designs at prices that suit your budget —
+          where luxury meets accessibility for every home and lifestyle.
+        </p>
+      </div>
+    </div>
+
+    <div className="why-card">
+      <img
+        src="https://i.pinimg.com/1200x/b6/6f/e0/b66fe0b2037764e4298c713434d18a48.jpg"
+        alt="Wide Variety"
+      />
+      <div className="why-content">
+        <h3>Wide Variety</h3>
+        <p>
+          From timeless classics to modern minimalism, our vast selection helps you
+          find the perfect match for your personality and needs.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
 
       <Footer />
     </div>
