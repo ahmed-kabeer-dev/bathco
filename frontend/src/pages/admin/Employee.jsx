@@ -237,7 +237,6 @@ function Employee() {
     <AdminDashboard>
       
       <div className="employee-page">
-        <h1>Employee Management</h1>
 
         {/* Tabs */}
         <div className="tab-buttons">
@@ -262,7 +261,7 @@ function Employee() {
         </div>
 
       
-            
+            <h1>Employee Management</h1>
             {showAddForm && (
               <>
                 <div className="modal-overlay" onClick={() => setShowAddForm(false)}></div>
@@ -411,3 +410,14 @@ function Employee() {
 }
 
 export default Employee;
+
+export const fetchEmployees = async () => {
+  try {
+    const res = await axios.get("http://localhost:5000/api/admin/employees");
+    return res.data;
+  } catch (err) {
+    console.error(err);
+    return [];
+  }
+};
+

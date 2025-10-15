@@ -115,86 +115,22 @@
   vertical-align: middle;
 }
 
-/* Delete/Edit Buttons */
-.btn-edit, .btn-delete {
+/* Delete Button */
+.btn-delete {
   padding: 8px 14px;
   border: none;
   border-radius: 8px;
+  background: #dc3545;
+  color: white;
   cursor: pointer;
   font-weight: 600;
   transition: all 0.25s ease;
 }
-
-.btn-edit {
-  background: #ffc107;
-  color: black;
-}
-.btn-edit:hover {
-  transform: scale(1.05);
-}
-
-.btn-delete {
-  background: #dc3545;
-  color: white;
-}
 .btn-delete:hover {
+  background: #b52a37;
   transform: scale(1.05);
 }
 
-/* ===== Modal Forms ===== */
-.add-employee-form {
-  position: fixed;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  background: white;
-  border-radius: 12px;
-  padding: 30px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.25);
-  z-index: 1001;
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-  width: 400px;
-}
-
-.add-employee-form input,
-.add-employee-form select {
-  width: 100%;
-  padding: 12px;
-  border-radius: 12px;
-  border: 1px solid #ddd;
-}
-
-.add-employee-form button {
-  padding: 12px;
-  border: none;
-  border-radius: 12px;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.add-employee-form button:first-of-type {
-  background: linear-gradient(135deg, #28a745, #3ddc84);
-  color: white;
-}
-.add-employee-form button:last-of-type {
-  background: #dc3545;
-  color: white;
-}
-
-/* ===== Modal Overlay ===== */
-.modal-overlay {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0,0,0,0.4);
-  z-index: 1000;
-}
-
-/* ===== Reports & Analytics Section ===== */
 /* ===== Report Download Button ===== */
 .btn-report {
   display: inline-flex;
@@ -212,7 +148,6 @@
   box-shadow: 0 6px 14px rgba(59, 76, 202, 0.25);
   transition: all 0.3s ease;
 }
-
 .btn-report:hover {
   transform: translateY(-3px);
   box-shadow: 0 10px 22px rgba(59, 76, 202, 0.35);
@@ -383,7 +318,7 @@
   font-weight: 600;
 }
 
-/* Metric Cards (simpler, no prominent border/shadow) */
+/* Metric Cards */
 .reports-metrics {
   display: flex;
   gap: 20px;
@@ -393,8 +328,10 @@
   flex: 1;
   padding: 18px;
   border-radius: 10px;
-  background: #f8f9fc;
+  background: #f9faff;
+  border: 1px solid #e0e4ff;
   text-align: center;
+  box-shadow: 0 2px 6px rgba(59, 76, 202, 0.08);
 }
 .reports-metrics .card h3 {
   font-size: 14px;
@@ -417,15 +354,9 @@
 .reports-charts .chart-box {
   padding: 18px;
   background: #fff;
+  border: 1px solid #e0e0e0;
   border-radius: 10px;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
-}
-.chart-box h3 {
-  font-size: 16px;
-  font-weight: 600;
-  margin-bottom: 14px;
-  color: #333;
-  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
 }
 
 /* Latest Employees Table */
@@ -440,100 +371,31 @@
 }
 .latest-employees table {
   width: 100%;
-  border-collapse: separate;
-  border-spacing: 0 8px;
-}
-.latest-employees th {
-  background: linear-gradient(135deg, #3b4cca, #6a5af9);
-  color: #fff;
-  font-weight: 600;
-  text-align: left;
-  padding: 14px 18px;
-}
-.latest-employees td {
-  padding: 14px 18px;
-  background: #f8f9fc;
-  border-radius: 12px;
-}
-
-/* ===== Tabs ===== */
-.tab-buttons {
-  display: flex;
-  width: 100%;
-  margin-bottom: 20px;
-  background: linear-gradient(135deg, #3b4cca, #6a5af9);
+  border-collapse: collapse;
+  background: #fff;
   border-radius: 8px;
   overflow: hidden;
 }
-
-.tab-btn {
-  flex: 1;
-  padding: 12px 0;
-  border: none;
-  font-weight: 500;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  background-color: transparent;
-  color: white;
-  text-align: center;
-  font-size: 16px;
+.latest-employees th {
+  background: #3b4cca;
+  color: #fff;
+  padding: 10px;
+  text-align: left;
+  font-size: 14px;
+}
+.latest-employees td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+  color: #555;
+}
+.latest-employees tr:nth-child(even) {
+  background: #f8f9ff;
 }
 
-.tab-btn.active {
-  background-color: rgba(255, 255, 255, 0.2);
-}
-
-.tab-btn:hover {
-  background-color: rgba(247, 235, 235, 0.1);
-}
-
-/* Download Report Button */
+/* Download Report Button Alignment */
 .download-report {
   display: flex;
   justify-content: flex-end;
   margin-top: 20px;
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-  .employee-table thead {
-    display: none;
-  }
-  .employee-table tbody tr {
-    display: block;
-    margin-bottom: 16px;
-  }
-  .employee-table tbody td {
-    display: flex;
-    justify-content: space-between;
-    padding: 12px 16px;
-  }
-  .employee-table tbody td::before {
-    content: attr(data-label);
-    font-weight: 600;
-    color: #3b4cca;
-  }
-  .reports-charts {
-    grid-template-columns: 1fr;
-  }
-}
-
-/* Report Button */ 
-.btn-report { 
-display: inline-flex; 
-align-items: center; 
-gap: 8px; 
-padding: 12px 22px; 
-font-size: 15px; 
-font-weight: 600; 
-border: none; 
-border-radius: 12px; 
-cursor: pointer; 
-background:#63b642; 
-color: #fff; 
-box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25); 
-transition: all 0.3s ease; 
-} 
-.btn-report:hover { 
-transform: translateY(-3px); 
 }

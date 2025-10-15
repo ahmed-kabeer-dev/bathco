@@ -358,3 +358,14 @@ function Orders() {
 }
 
 export default Orders;
+
+export const fetchOrders = async () => {
+  try {
+    const res = await axios.get("http://localhost:5000/api/orders");
+    return res.data;
+  } catch (err) {
+    console.error(err);
+    return [];
+  }
+};
+
